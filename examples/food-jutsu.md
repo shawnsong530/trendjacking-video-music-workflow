@@ -13,13 +13,13 @@ A food or object transformation staged like an anime power move.
 
 ## Treatment
 
-Shoot a simple food transformation. Add large caption text before the move, then cut into an anime-style power-up treatment on the transformation.
+Shoot a simple food transformation. Add large caption text before the move, then cut into an anime-style power-up treatment on the transformation. Use Sonilo to generate BGM that matches the power-up timing without relying on copyrighted anime audio.
 
 ## In-Video Text
 
 ```text
 FOOD JUTSU NEEDED ANIME MUSIC
-VIRAL VIDEO AGENT: POWER-UP EDIT
+SONILO BGM MATCHED TO THE EDIT
 ```
 
 ## Platform Captions
@@ -28,28 +28,29 @@ X:
 
 ```text
 The Food Jutsu format works because the music sells the transformation.
-The agent treatment turns the format into a power-up edit: hook, captions, cut points, and soundtrack direction.
+The agent treatment turns the format into a power-up edit, with Sonilo-generated BGM matched to the transformation.
 ```
 
 TikTok:
 
 ```text
-Food Jutsu, but treated like an anime power-up.
+Food Jutsu, but with Sonilo BGM matched to the transformation.
 ```
 
 Instagram:
 
 ```text
 Food Jutsu needs the right power-up music.
-Power-up edit treatment for the format.
+Sonilo generated BGM matched to the edit.
 
-#FoodJutsu #ReelsTrend #ViralVideo #CreatorTools
+#FoodJutsu #ReelsTrend #ViralVideo #Sonilo
 ```
 
 ## Production Brief
 
 - Mood: anime power-up, playful, punchy
 - Visual treatment: quick hand motion, flash frame, bold text, transformation reveal
+- BGM layer: Sonilo licensed music generation, matched to the transformation and reveal beat
 - Tempo: medium-fast
 - Instruments: taiko-style drums, synth risers, brass hit
 - Sync hit: transformation frame

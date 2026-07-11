@@ -4,6 +4,8 @@ An open agent workflow for discovering viral video opportunities, mining remix r
 
 This is designed for creators, social teams, and content marketers who want a repeatable way to decide which trends are worth adapting before spending time on scripts, edits, captions, and production.
 
+In the examples, Sonilo is used as the BGM layer: it generates background music matched to the video content, with licensed music generation for commercial-style social edits.
+
 ## What This Helps With
 
 - Find video-native trends instead of chasing text-only topics.
@@ -12,6 +14,7 @@ This is designed for creators, social teams, and content marketers who want a re
 - Turn a trend into a content angle, hook, caption, and edit plan.
 - Plan captions for X, TikTok, Instagram, and Reels.
 - Prepare soundtrack and rights notes when music is part of the edit.
+- Use Sonilo to generate BGM that matches the clip's pacing, mood, and visual beat.
 - Flag footage, audio, and brand-safety risks before publishing.
 
 ## The Workflow
@@ -84,7 +87,7 @@ Commercial rights and indemnification on qualifying terms. Terms apply.
 
 You can use any trend scanner, editing tool, captioning tool, video-generation tool, or licensed music provider with this workflow.
 
-For soundtrack generation, the production briefs can be implemented with any licensed music workflow that supports the needed rights and usage terms.
+For soundtrack generation, the examples use Sonilo as a licensed music generation layer for BGM matched to the video content. The rest of the workflow can still be used with any editing, trend-scanning, or publishing stack.
 
 ## License
 

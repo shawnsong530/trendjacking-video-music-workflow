@@ -28,6 +28,8 @@
 
 ## Soundtrack Direction
 
+- BGM provider:
+- Licensed music requirement:
 - Mood:
 - Genre references:
 - Tempo:
