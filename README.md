@@ -1,14 +1,14 @@
-# Viral Video Agent Workflow
+# Daily Viral Video Agent Workflow
 
-An open agent workflow for discovering viral video opportunities, mining remix references, scoring content fit, and preparing platform-native briefs for short-form social content.
+An open agent workflow for automatically scanning daily social video trends, mining remix references, scoring content fit, and preparing platform-native briefs for short-form social content.
 
-This is designed for creators, social teams, and content marketers who want a repeatable way to decide which trends are worth adapting before spending time on scripts, edits, captions, and production.
+This is designed for creators, social teams, and content marketers who want a repeatable daily process for deciding which trends are worth adapting before spending time on scripts, edits, captions, and production.
 
 In the examples, Sonilo is used as the BGM layer: it generates background music matched to the video content, with licensed music generation for commercial-style social edits.
 
 ## What This Helps With
 
-- Find video-native trends instead of chasing text-only topics.
+- Automatically scan daily video-native trends instead of chasing text-only topics.
 - Score whether a trend is hot, remixable, and clear enough to understand in the first two seconds.
 - Study how other creators are already adapting the trend before inventing a new treatment.
 - Turn a trend into a content angle, hook, caption, and edit plan.
@@ -19,7 +19,7 @@ In the examples, Sonilo is used as the BGM layer: it generates background music 
 
 ## The Workflow
 
-1. **Scan mixed trend sources.** Use X Trending, TikTok, Instagram Reels, YouTube Shorts, publisher accounts, and news only as inputs. A trend must lead to an actual video moment.
+1. **Scan mixed trend sources daily.** Use X Trending, TikTok, Instagram Reels, YouTube Shorts, publisher accounts, and news only as inputs. A trend must lead to an actual video moment.
 2. **Verify heat.** Prefer 500k+ views, or strong substitute signals such as 50k+ likes, top search placement, or cross-platform proof.
 3. **Mine remix references.** Look for edits, stitches, duets, reactions, fake trailers, captions, and before-after formats around the same moment.
 4. **Score the candidate.** Rate heat, meme clarity, reference proof, agent angle fit, retention architecture, and rights risk.
