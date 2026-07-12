@@ -29,9 +29,11 @@
 ## Soundtrack Direction
 
 - BGM provider:
+- Video length:
 - Licensed music requirement:
+- Match target:
 - Mood:
-- Genre references:
+- Sound direction:
 - Tempo:
 - Instruments:
 - Energy curve:

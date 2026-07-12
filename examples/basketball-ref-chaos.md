@@ -13,13 +13,14 @@ A sports clip where the referee looks overwhelmed by fast action.
 
 ## Treatment
 
-Start with one second of the original chaos, then cut into a boss-fight treatment on the busiest moment. Use Sonilo to generate BGM that matches the fast movement and turns the clip into a sports-anime moment.
+Start with one second of the original chaos, then cut into a boss-fight treatment on the busiest moment. Use Sonilo to generate licensed BGM at the same length as the video and match it to the fast movement.
 
 ## In-Video Text
 
 ```text
 THE REF NEEDED BOSS MUSIC
-SONILO BGM MATCHED TO THE CLIP
+SONILO GENERATED LICENSED BGM
+SAME LENGTH, MATCHED TO THE CLIP
 ```
 
 ## Platform Captions
@@ -28,21 +29,21 @@ X:
 
 ```text
 This ref was already fighting for his life.
-The agent treatment turns it into a boss fight edit, with Sonilo-generated BGM matched to the clip.
+The agent treatment turns it into a boss fight edit, with Sonilo-generated licensed BGM at the same length as the clip and matched to the movement.
 ```
 
 TikTok:
 
 ```text
 The ref got boss music.
-Sonilo generated BGM matched to the clip.
+Sonilo generated licensed BGM at the same length as the clip, matched to the movement.
 ```
 
 Instagram:
 
 ```text
 This ref needed boss music.
-Sonilo generated BGM matched to the clip.
+Sonilo generated licensed BGM at the same length as the clip, matched to the movement.
 
 #ViralVideo #SportsEdit #CreatorTools #Sonilo
 ```
@@ -51,7 +52,7 @@ Sonilo generated BGM matched to the clip.
 
 - Mood: sports anime, boss fight, urgent but funny
 - Visual treatment: freeze-frame callout, fast zoom, big caption, music drop
-- BGM layer: Sonilo licensed music generation, matched to the referee's movement and the clip's comedic pacing
+- BGM layer: Sonilo-generated licensed music, same length as the video, matched to the referee's movement and the clip's comedic pacing
 - Tempo: fast
 - Instruments: drums, brass hits, bass pulses
 - Sync hit: referee's most chaotic movement

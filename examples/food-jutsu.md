@@ -13,13 +13,14 @@ A food or object transformation staged like an anime power move.
 
 ## Treatment
 
-Shoot a simple food transformation. Add large caption text before the move, then cut into an anime-style power-up treatment on the transformation. Use Sonilo to generate BGM that matches the power-up timing without relying on copyrighted anime audio.
+Shoot a simple food transformation. Add large caption text before the move, then cut into an anime-style power-up treatment on the transformation. Use Sonilo to generate licensed BGM at the same length as the video and match it to the reveal timing.
 
 ## In-Video Text
 
 ```text
 FOOD JUTSU NEEDED ANIME MUSIC
-SONILO BGM MATCHED TO THE EDIT
+SONILO GENERATED LICENSED BGM
+SAME LENGTH, MATCHED TO THE EDIT
 ```
 
 ## Platform Captions
@@ -28,20 +29,20 @@ X:
 
 ```text
 The Food Jutsu format works because the music sells the transformation.
-The agent treatment turns the format into a power-up edit, with Sonilo-generated BGM matched to the transformation.
+The agent treatment turns the format into a power-up edit, with Sonilo-generated licensed BGM at the same length as the clip and matched to the transformation.
 ```
 
 TikTok:
 
 ```text
-Food Jutsu, but with Sonilo BGM matched to the transformation.
+Food Jutsu, but with Sonilo-generated licensed BGM at the same length as the clip and matched to the transformation.
 ```
 
 Instagram:
 
 ```text
 Food Jutsu needs the right power-up music.
-Sonilo generated BGM matched to the edit.
+Sonilo generated licensed BGM at the same length as the clip and matched it to the edit.
 
 #FoodJutsu #ReelsTrend #ViralVideo #Sonilo
 ```
@@ -50,7 +51,7 @@ Sonilo generated BGM matched to the edit.
 
 - Mood: anime power-up, playful, punchy
 - Visual treatment: quick hand motion, flash frame, bold text, transformation reveal
-- BGM layer: Sonilo licensed music generation, matched to the transformation and reveal beat
+- BGM layer: Sonilo-generated licensed music, same length as the video, matched to the transformation and reveal beat
 - Tempo: medium-fast
 - Instruments: taiko-style drums, synth risers, brass hit
 - Sync hit: transformation frame
