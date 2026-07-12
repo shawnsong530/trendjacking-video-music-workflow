@@ -20,6 +20,8 @@
 
 ## Visual Treatment
 
+- Video model:
+- Model task:
 - Crop / aspect ratio:
 - Caption placement:
 - Watermark / attribution handling:

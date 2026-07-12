@@ -51,6 +51,8 @@ Sonilo generated licensed BGM at the same length as the clip, matched to the mov
 ## Production Brief
 
 - Mood: sports anime, boss fight, urgent but funny
+- Video model: Seedance 2.0 or Runway Gen-4
+- Model task: video-to-video transformation with stronger motion, fast zoom, and stylized action emphasis
 - Visual treatment: freeze-frame callout, fast zoom, big caption, music drop
 - BGM layer: Sonilo-generated licensed music, same length as the video, matched to the referee's movement and the clip's comedic pacing
 - Tempo: fast

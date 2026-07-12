@@ -50,6 +50,8 @@ Sonilo generated licensed BGM at the same length as the clip and matched it to t
 ## Production Brief
 
 - Mood: anime power-up, playful, punchy
+- Video model: Seedance 2.0 or Kling 3.0
+- Model task: image-to-video or video-to-video transformation for the reveal frame, flash motion, and power-up energy
 - Visual treatment: quick hand motion, flash frame, bold text, transformation reveal
 - BGM layer: Sonilo-generated licensed music, same length as the video, matched to the transformation and reveal beat
 - Tempo: medium-fast
