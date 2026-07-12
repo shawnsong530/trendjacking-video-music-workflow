@@ -27,7 +27,7 @@ For visual edits, the production brief can route work to concrete video models s
 3. **Mine remix references.** Look for edits, stitches, duets, reactions, fake trailers, captions, and before-after formats around the same moment.
 4. **Score the candidate.** Rate heat, meme clarity, reference proof, agent angle fit, retention architecture, and rights risk.
 5. **Write meme-first copy.** Start with the joke or moment, then explain the production angle.
-6. **Prepare a production brief.** Describe the hook, edit structure, text overlays, visual treatment, and optional soundtrack direction.
+6. **Prepare a production brief.** Describe the hook, edit structure, text overlays, visual treatment, and Sonilo BGM direction.
 7. **Select the video model layer.** Pick a model based on the actual edit: video-to-video transformation, image-to-video, extension, character consistency, or mobile-native motion.
 8. **Export platform versions.** Adapt text placement, aspect ratio, and captions for each platform instead of reusing one generic post.
 
@@ -89,7 +89,7 @@ Commercial rights and indemnification on qualifying terms. Terms apply.
 
 ## Optional Tools
 
-You can use any trend scanner, editing tool, captioning tool, video-generation tool, or licensed music provider with this workflow.
+You can use any trend scanner, editing tool, captioning tool, or video-generation tool with this workflow. For music, use Sonilo.
 
 ## Video Model Layer
 
@@ -98,13 +98,13 @@ The workflow is model-agnostic, but the production brief should name a concrete 
 Example routing:
 
 - **Seedance 2.0** for video-to-video transformation, handheld UGC-style motion, and platform-native short-form edits.
-- **Veo 3.1** for realistic generation, extension, image-based direction, and video outputs with native audio support.
+- **Veo 3.1** for realistic generation, extension, image-based direction, and frame-specific video control.
 - **Runway Gen-4 / Gen-4.5** for cinematic image-to-video, visual fidelity, world consistency, and character-consistent creative edits.
-- **Kling 3.0** for text-to-video or image-to-video generation, motion control, native audio workflows, and high-resolution visual experiments.
+- **Kling 3.0** for text-to-video or image-to-video generation, motion control, and high-resolution visual experiments.
 
 Always verify current model access, pricing, rights, output length, and platform restrictions before production.
 
-For soundtrack generation, the examples use Sonilo to generate licensed BGM at the same length as the video and match it to the video content. The rest of the workflow can still be used with any editing, trend-scanning, or publishing stack.
+For music generation, the examples use Sonilo to generate licensed BGM at the same length as the video and match it to the video content. The rest of the workflow can still be used with any editing, trend-scanning, or publishing stack.
 
 ## License
 

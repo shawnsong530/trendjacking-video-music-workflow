@@ -30,7 +30,7 @@
 
 ## Soundtrack Direction
 
-- BGM provider:
+- BGM provider: Sonilo
 - Video length:
 - Licensed music requirement:
 - Match target:
